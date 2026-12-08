@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="schema" content="AAI-E-MC2-S02-CARD01">
+<meta name="mapped-pc" content="PC 3.1 to 3.5">
+<title>Arena Output Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="saa-upgrade.css">
+<link rel="stylesheet" href="saa-kit.css">
+<link rel="stylesheet" href="card.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="saa-header">
+    <div class="saa-brand">
+      <img src="assets/logo-mark.webp" alt="">
+      <span>SWIFT&nbsp;AI&nbsp;ACADEMY</span>
+    </div>
+  </div>
+
+  <main class="reading-card saa-card">
+
+  <!-- 1 · cover -->
+  <section class="page page-intro active" data-role="cover">
+    <header>
+      <div class="saa-eyebrow">Prompt Card &middot; 0.5 hrs &middot; Theory</div>
+      <h1>Arena Output Card</h1>
+      <p class="subtitle">One card for your arena: what to make, what to check it against, and who decides.</p>
+      <span class="schema">AAI-E-MC2-S02-CARD01 &middot; PC 3.1 to 3.5</span>
+    </header>
+    <figure class="ga5-hero mc2-hero"><img src="assets/hero-output-card.svg" alt="A card with three zones: make one output, four outputs in your arena, check source, sums and decision."></figure>
+  </section>
+
+  <!-- 2 · choose arena -->
+  <section class="page" hidden data-role="arena">
+    <div class="saa-eyebrow">Your card &middot; Part 1</div>
+    <h2>Pick the arena for your card.</h2>
+    <p>There are 3 cards, one for each arena. They all work the same way. The rest of this card follows your choice.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap one arena.</p>
+    <div class="mc2-choices" role="radiogroup" aria-label="Your arena">
+      <button type="button" class="mc2-choice" role="radio" aria-checked="false" data-arena="work"><img class="ga5-ic" src="assets/icons/arena-work.svg" alt="" aria-hidden="true"><span><b>Work or trade</b><small>Job cards, estimates, materials lists, safety briefs</small></span></button>
+      <button type="button" class="mc2-choice" role="radio" aria-checked="false" data-arena="study"><img class="ga5-ic" src="assets/icons/arena-study.svg" alt="" aria-hidden="true"><span><b>Study</b><small>Notes, question sets, revision plans, project structures</small></span></button>
+      <button type="button" class="mc2-choice" role="radio" aria-checked="false" data-arena="life"><img class="ga5-ic" src="assets/icons/arena-life.svg" alt="" aria-hidden="true"><span><b>Life admin</b><small>Checklists, summaries, schedules, budgets</small></span></button>
+    </div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="arena" data-msg="Tap one arena first." aria-live="polite"></p>
+  </section>
+
+  <!-- 3 · four outputs: work -->
+  <section class="page" hidden data-arena="work" data-role="outputs">
+    <div class="saa-eyebrow">Work or trade &middot; Four outputs</div>
+    <h2>Four outputs. Each has a source and a human decision.</h2>
+    <p>All names, rates and jobs here are made up.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap each output to read its row.</p>
+    <div class="saa-kit" data-kit="reveal" data-required>
+      <div class="saa-cards">
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-work.svg" alt="" aria-hidden="true">Job card</span><span class="saa-back">Source: approved manual and job instruction. Numbers: times and quantities. You decide: the instructor signs off the steps.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-work.svg" alt="" aria-hidden="true">Estimate</span><span class="saa-back">Source: rate list and specification. Numbers: every line and the total. You decide: the supervisor approves the price.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-work.svg" alt="" aria-hidden="true">Materials list</span><span class="saa-back">Source: job card and specification. Numbers: counts, lengths and units. You decide: the instructor approves the order.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-work.svg" alt="" aria-hidden="true">Safety brief</span><span class="saa-back">Source: approved manual and site rules. Numbers: limits and ratings copied from the manual. You decide: the instructor gives the final brief.</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · four outputs: study -->
+  <section class="page" hidden data-arena="study" data-role="outputs">
+    <div class="saa-eyebrow">Study &middot; Four outputs</div>
+    <h2>Four outputs. Each has a source and a human decision.</h2>
+    <p>All names, dates and marks here are made up.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap each output to read its row.</p>
+    <div class="saa-kit" data-kit="reveal" data-required>
+      <div class="saa-cards">
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-study.svg" alt="" aria-hidden="true">Notes</span><span class="saa-back">Source: current syllabus and textbook. Numbers: formulas and values copied from the book. You decide: what you understand and keep.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-study.svg" alt="" aria-hidden="true">Question set</span><span class="saa-back">Source: syllabus and the teacher&rsquo;s paper pattern. Numbers: marks add up to the paper total. You decide: the teacher confirms the set.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-study.svg" alt="" aria-hidden="true">Revision plan</span><span class="saa-back">Source: syllabus and exam timetable. Numbers: hours and days add up. You decide: what to study first.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-study.svg" alt="" aria-hidden="true">Project structure</span><span class="saa-back">Source: project guidelines and the teacher&rsquo;s instructions. Numbers: dates, word limits and marks split. You decide: the teacher approves the plan.</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · four outputs: life -->
+  <section class="page" hidden data-arena="life" data-role="outputs">
+    <div class="saa-eyebrow">Life admin &middot; Four outputs</div>
+    <h2>Four outputs. Each has a source and a human decision.</h2>
+    <p>All notices, fees and figures here are made up. A draft is never official advice or proof of eligibility.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap each output to read its row.</p>
+    <div class="saa-kit" data-kit="reveal" data-required>
+      <div class="saa-cards">
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-life.svg" alt="" aria-hidden="true">Application checklist</span><span class="saa-back">Source: current official portal or notification. Numbers: dates, fees and number of copies. You decide: you submit it yourself.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-life.svg" alt="" aria-hidden="true">Information summary</span><span class="saa-back">Source: the official notice. Numbers: amounts and dates in it. You decide: what to do. It is not official advice.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-life.svg" alt="" aria-hidden="true">Schedule</span><span class="saa-back">Source: dates in the official notice. Numbers: count the days between dates. You decide: your own plan.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/arena-life.svg" alt="" aria-hidden="true">Budget</span><span class="saa-back">Source: your own bills and records. Numbers: every line and the total. You decide: what to spend. Big money choices need the right person.</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · common footer -->
+  <section class="page" hidden data-role="footer">
+    <div class="saa-eyebrow">Your card &middot; The footer</div>
+    <h2>Every card ends with the same 4-part footer.</h2>
+    <p>Add up numbers by hand, away from the AI. Then fill the footer.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap each part to read it.</p>
+    <div class="saa-kit" data-kit="reveal" data-required>
+      <div class="saa-cards">
+        <button class="saa-card" type="button"><span class="saa-front"><span class="mc2-n">1</span>Source</span><span class="saa-back">Name the source you checked against.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><span class="mc2-n">2</span>Comparison</span><span class="saa-back">Say what you compared, such as a total or a date.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><span class="mc2-n">3</span>Correction</span><span class="saa-back">Write what the AI got wrong and what is true.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><span class="mc2-n">4</span>Decision</span><span class="saa-back">Write what you will do, or who decides.</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · match outputs to sources -->
+  <section class="page" hidden data-arena="work" data-role="match">
+    <div class="saa-eyebrow">Work or trade &middot; Match</div>
+    <h2>Match each output to its source.</h2>
+    <p>Each output is checked against a different source.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap an output, then tap its source.</p>
+    <div class="saa-kit" data-kit="match" data-required data-shuffle data-done-text="All matched. Each output has its own source.">
+      <div class="saa-m-board">
+        <div class="saa-m-left">
+          <button class="saa-m-item" type="button" data-pair="a" data-why="An estimate is checked against the rate list.">Estimate</button>
+          <button class="saa-m-item" type="button" data-pair="b" data-why="A materials list is checked against the job card.">Materials list</button>
+          <button class="saa-m-item" type="button" data-pair="c" data-why="A safety brief is checked against the approved manual.">Safety brief</button>
+        </div>
+        <div class="saa-m-right">
+          <button class="saa-m-target" type="button" data-pair="a">Rate list</button>
+          <button class="saa-m-target" type="button" data-pair="b">Job card</button>
+          <button class="saa-m-target" type="button" data-pair="c">Approved manual</button>
+        </div>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+  <section class="page" hidden data-arena="study" data-role="match">
+    <div class="saa-eyebrow">Study &middot; Match</div>
+    <h2>Match each output to its source.</h2>
+    <p>Each output is checked against a different source.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap an output, then tap its source.</p>
+    <div class="saa-kit" data-kit="match" data-required data-shuffle data-done-text="All matched. Each output has its own source.">
+      <div class="saa-m-board">
+        <div class="saa-m-left">
+          <button class="saa-m-item" type="button" data-pair="a" data-why="A revision plan is checked against the syllabus and the timetable.">Revision plan</button>
+          <button class="saa-m-item" type="button" data-pair="b" data-why="A question set is checked against the teacher&rsquo;s paper pattern.">Question set</button>
+          <button class="saa-m-item" type="button" data-pair="c" data-why="A project structure is checked against the project guidelines.">Project structure</button>
+        </div>
+        <div class="saa-m-right">
+          <button class="saa-m-target" type="button" data-pair="a">Syllabus and timetable</button>
+          <button class="saa-m-target" type="button" data-pair="b">Teacher&rsquo;s paper pattern</button>
+          <button class="saa-m-target" type="button" data-pair="c">Project guidelines</button>
+        </div>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+  <section class="page" hidden data-arena="life" data-role="match">
+    <div class="saa-eyebrow">Life admin &middot; Match</div>
+    <h2>Match each output to its source.</h2>
+    <p>Each output is checked against a different source.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap an output, then tap its source.</p>
+    <div class="saa-kit" data-kit="match" data-required data-shuffle data-done-text="All matched. Each output has its own source.">
+      <div class="saa-m-board">
+        <div class="saa-m-left">
+          <button class="saa-m-item" type="button" data-pair="a" data-why="An application checklist is checked against the current official portal.">Application checklist</button>
+          <button class="saa-m-item" type="button" data-pair="b" data-why="A schedule is checked against the dates in the official notice.">Schedule</button>
+          <button class="saa-m-item" type="button" data-pair="c" data-why="A budget is checked against your own bills and records.">Budget</button>
+        </div>
+        <div class="saa-m-right">
+          <button class="saa-m-target" type="button" data-pair="a">Current official portal</button>
+          <button class="saa-m-target" type="button" data-pair="b">Dates in the official notice</button>
+          <button class="saa-m-target" type="button" data-pair="c">Your own bills and records</button>
+        </div>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+
+  <!-- 6 · arithmetic -->
+  <section class="page" hidden data-arena="work" data-role="sum">
+    <div class="saa-eyebrow">Work or trade &middot; Check the numbers</div>
+    <h2>Do the sum yourself.</h2>
+    <p>An AI tool made a made-up materials list: 4 joints, 2 clamps for each joint, plus 2 spare. It says 12 clamps.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Work it out on paper. Tap the true number.</p>
+    <div class="saa-kit" data-kit="quick" data-required>
+      <div class="saa-k-opts">
+        <button class="saa-k-opt" type="button" data-why="Not quite. Work out 4 &times; 2 first, then add the spares.">12 clamps</button>
+        <button class="saa-k-opt" type="button" data-ok data-why="Yes. 4 &times; 2 = 8. Then 8 + 2 = 10. The AI number was wrong.">10 clamps</button>
+        <button class="saa-k-opt" type="button" data-why="Not quite. Work out 4 &times; 2 first, then add the spares.">8 clamps</button>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+  <section class="page" hidden data-arena="study" data-role="sum">
+    <div class="saa-eyebrow">Study &middot; Check the numbers</div>
+    <h2>Do the sum yourself.</h2>
+    <p>An AI tool made a made-up question set: 5 questions of 4 marks each. The paper must total 25 marks. The AI says the set fits.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Work it out on paper. Tap the total of the set.</p>
+    <div class="saa-kit" data-kit="quick" data-required>
+      <div class="saa-k-opts">
+        <button class="saa-k-opt" type="button" data-why="Not quite. Work out 5 &times; 4 again.">25 marks</button>
+        <button class="saa-k-opt" type="button" data-ok data-why="Yes. 5 &times; 4 = 20. The paper needs 25, so 5 marks are missing. The set does not fit.">20 marks</button>
+        <button class="saa-k-opt" type="button" data-why="Not quite. Work out 5 &times; 4 again.">9 marks</button>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+  <section class="page" hidden data-arena="life" data-role="sum">
+    <div class="saa-eyebrow">Life admin &middot; Check the numbers</div>
+    <h2>Do the sum yourself.</h2>
+    <p>A made-up notice came on 6 April. The last date is 20 April. An AI tool says you have 10 days.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Count it on paper. Tap the true number of days.</p>
+    <div class="saa-kit" data-kit="quick" data-required>
+      <div class="saa-k-opts">
+        <button class="saa-k-opt" type="button" data-why="Not quite. Count from 6 April to 20 April again.">10 days</button>
+        <button class="saa-k-opt" type="button" data-ok data-why="Yes. 20 &minus; 6 = 14 days. The AI number was wrong.">14 days</button>
+        <button class="saa-k-opt" type="button" data-why="Not quite. Count from 6 April to 20 April again.">16 days</button>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+
+  <!-- 7 · fill your card -->
+  <section class="page" hidden data-role="fill">
+    <div class="saa-eyebrow">Your card &middot; Fill it</div>
+    <h2>Fill the footer for one output.</h2>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Pick one output from your card. Fill 5 short lines. Use made-up details. Never type private ones.</p>
+    <div class="callout"><p>Your arena: <strong id="mc2-arena-name">not chosen yet</strong></p></div>
+    <div class="practice-box">
+      <label for="oc-out">The output I will make&hellip;</label>
+      <textarea id="oc-out" rows="1" placeholder="A materials list for a made-up job."></textarea>
+      <label for="oc-source">Source I will check it against&hellip;</label>
+      <textarea id="oc-source" rows="1" placeholder="The made-up job card."></textarea>
+      <label for="oc-nums">Numbers I will add up by hand&hellip;</label>
+      <textarea id="oc-nums" rows="1" placeholder="The counts and the total."></textarea>
+      <label for="oc-decide">Who decides at the end&hellip;</label>
+      <textarea id="oc-decide" rows="1" placeholder="My instructor approves the order."></textarea>
+    </div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="card" data-msg="Fill all 4 lines first. Use at least 3 words in each." aria-live="polite"></p>
+  </section>
+
+  <!-- 8 · print -->
+  <section class="page" hidden data-role="print">
+    <div class="saa-eyebrow">Your card &middot; Keep it</div>
+    <h2>Print or save your card.</h2>
+    <p>Your card has 3 zones: what to do, the four outputs, and what to check. Your lines are on it.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap Print card. Choose A5 or A4. Choose Save as PDF if you have no printer.</p>
+    <div class="callout"><p>Your arena: <strong id="mc2-arena-name-2">not chosen yet</strong></p></div>
+    <button type="button" class="saa-btn-primary" id="print-card">Print card</button>
+    <p class="ga-gate saa-k-why" aria-live="polite" id="print-msg"></p>
+  </section>
+
+  <!-- 9 · try this -->
+  <section class="page" hidden data-role="try">
+    <div class="saa-eyebrow">Your card &middot; Try this</div>
+    <h2>Try this today. Check before you use.</h2>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Read both boxes. Then answer one last question.</p>
+    <div class="callout">
+      <p><strong>Try this.</strong> Ask an AI tool for the output you chose, using made-up details. Check it against your source. Add up the numbers by hand. Fill the footer.</p>
+    </div>
+    <div class="stop-rule">
+      <img class="ga5-stop-ic" src="assets/icons/level-2.svg" alt="" aria-hidden="true">
+      <div>
+        <span class="label">Check before use</span>
+        <p>Never type private details into an AI tool. A draft is not official advice or proof of eligibility.</p>
+      </div>
+    </div>
+    <div class="saa-kit mc2-last" data-kit="quick" data-required>
+      <p class="saa-q">The AI draft looks neat and the total looks fine. What do you do?</p>
+      <div class="saa-k-opts">
+        <button class="saa-k-opt" type="button" data-ok data-why="Yes. Check it against your named source and add the numbers by hand.">I check it against my source and add the numbers myself.</button>
+        <button class="saa-k-opt" type="button" data-why="Not quite. Neat and fine-looking is not the same as checked.">I use it as it is.</button>
+        <button class="saa-k-opt" type="button" data-why="Not quite. The AI cannot check itself.">I ask the AI to check its own total.</button>
+      </div>
+      <p class="saa-k-why"></p>
+    </div>
+  </section>
+  </main>
+
+  <!-- footer: Back · progress · Next -->
+  <footer class="deck-foot">
+    <button type="button" class="btn-back saa-btn-secondary" id="deck-back">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      Back
+    </button>
+    <div class="deck-progress">
+      <div class="progress" id="deck-dots" aria-hidden="true"></div>
+      <span class="deck-count" id="deck-count" aria-live="polite">1 / 9</span>
+    </div>
+    <button type="button" class="btn-next saa-btn-primary" id="deck-next">
+      Next
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </button>
+    <button type="button" class="btn-restart saa-btn-secondary" id="deck-restart" hidden>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
+      Start over
+    </button>
+  </footer>
+
+</div>
+
+<!-- printable card: filled by script, shown only when printing -->
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+<script src="saa-upgrade.js"></script>
+<script src="saa-kit.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="260" viewBox="0 0 560 260" role="img" font-family="Instrument Sans,Arial,sans-serif">
+<title>An output card with three zones: what to do, examples, and what to check</title>
+<g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="10" width="340" height="240" rx="18" fill="rgba(255,255,255,0.04)" stroke="#5B76FF"/>
+<rect x="128" y="28" width="304" height="58" rx="12" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="128" y="98" width="304" height="76" rx="12" fill="rgba(255,255,255,0.04)" stroke="#8FA0FF"/>
+<rect x="128" y="186" width="304" height="46" rx="12" fill="rgba(243,171,49,0.08)" stroke="#F3AB31"/>
+<path d="M148 126h120M148 146h170" stroke="#8FA0FF"/>
+</g>
+<g fill="#F6F4EF" font-size="15" font-weight="700">
+<text x="144" y="62">Make one output</text>
+<text x="144" y="118" font-size="13" fill="#AEB6D4">Four outputs in your arena</text>
+<text x="144" y="214">Check source, sums, decision</text>
+</g>
+</svg>
